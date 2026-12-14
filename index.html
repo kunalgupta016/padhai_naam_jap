@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#121212" />
+    <meta
+      name="description"
+      content="Nitya is a minimalist offline-first PWA for tracking daily Sadhana (Naam Jap mala counts, Katha listening) and focused Study sessions with streaks and analytics."
+    />
+    <meta
+      name="keywords"
+      content="Nitya, Naam Jap, Sadhana tracker, Katha tracker, Study tracker, Mala counter, Bhakti PWA, Habit tracker, Focus timer"
+    />
+    <meta name="author" content="Nitya" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nitya" />
+    <meta property="og:title" content="Nitya — Daily Naam Jap, Katha &amp; Study Tracker PWA" />
+    <meta
+      property="og:description"
+      content="Track your daily Sadhana (Naam Jap &amp; Katha) and Study sessions in a calm, distraction-free offline-first PWA."
+    />
+    <meta property="og:image" content="/icon.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Nitya — Daily Naam Jap, Katha &amp; Study Tracker PWA" />
+    <meta
+      name="twitter:description"
+      content="Track your daily Sadhana (Naam Jap &amp; Katha) and Study sessions in a calm, distraction-free offline-first PWA."
+    />
+    <meta name="twitter:image" content="/icon.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <title>Nitya — Daily Naam Jap, Katha &amp; Study Tracker PWA</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Nitya",
+        "description": "Minimalist offline-first PWA for tracking daily Sadhana (Naam Jap, Katha) and Study sessions.",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#121212] text-[#F3F4F6] antialiased selection:bg-[#F59E0B]/20 selection:text-[#FFC107]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
